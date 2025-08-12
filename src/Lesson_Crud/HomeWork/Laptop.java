@@ -1,7 +1,6 @@
 package Lesson_Crud.HomeWork;
 
-import java.time.LocalDate;
-import java.util.Arrays;
+
 
 public class Laptop {
     private long id;

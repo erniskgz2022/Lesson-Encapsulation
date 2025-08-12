@@ -1,5 +1,4 @@
 package Lesson_Crud.HomeWork;
-import java.util.Arrays;
 import java.util.Scanner;
 
 public class Main {
